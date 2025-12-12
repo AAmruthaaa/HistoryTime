@@ -1,0 +1,22 @@
+.timeline {
+  padding: 20px;
+  background: linear-gradient(120deg, #FFDEE9, #B5FFFC);
+}
+
+.category-section {
+  margin-bottom: 40px;
+}
+
+.category-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.category-events {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
